@@ -54,6 +54,11 @@ jobs:
           distribution: temurin
           java-version: 21
       - run: npm install
+      - name: NDK et CMake (moteur llama.cpp)
+        run: |
+          SDKM="$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager"
+          yes | "$SDKM" --licenses > /dev/null || true
+          "$SDKM" "ndk;29.0.13113456" "cmake;3.22.1" > /dev/null
       - name: Cle de signature (secrets du depot)
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
