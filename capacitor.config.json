@@ -1,0 +1,12 @@
+{
+  "appId": "com.flo.ialocale",
+  "appName": "IA Locale",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "http",
+    "cleartext": true
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
